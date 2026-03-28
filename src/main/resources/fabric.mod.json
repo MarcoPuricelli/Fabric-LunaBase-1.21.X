@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "lunabase",
+	"version": "${version}",
+	"name": "LunaBase",
+	"description": "Are you ready to step on the Moon?",
+	"authors": [
+		"Marco Puricelli (Puriz)"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lunabase/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.puriz.lunabase.LunaBase"
+		],
+		"fabric-datagen": [
+			"net.puriz.lunabase.LunaBaseDataGenerator"
+		],
+		"client": [
+			"net.puriz.lunabase.LunaBaseClient"
+		]
+	},
+	"mixins": [
+		"lunabase.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
